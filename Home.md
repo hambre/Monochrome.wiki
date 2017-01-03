@@ -1,0 +1,27 @@
+Welcome to the Monochrome wiki!
+
+Here are some screenshots to show how the theme looks like:
+
+Main Menu:
+![Main Menu](https://cloud.githubusercontent.com/assets/6901566/21625674/084f8c0e-d20d-11e6-952b-7d65e1722666.png)
+
+Recordings list:
+![Recordings list](https://cloud.githubusercontent.com/assets/6901566/21625688/1304ccea-d20d-11e6-9012-aa034ff839f6.png)
+
+Video browser:
+![Video browser](https://cloud.githubusercontent.com/assets/6901566/21625697/24a5d9f8-d20d-11e6-9575-4ddc5f20cb97.png)
+
+Video gallery:
+![Video gallery](https://cloud.githubusercontent.com/assets/6901566/21625704/29decad8-d20d-11e6-95bf-9640cb470696.png)
+
+Video list:
+![Video list](https://cloud.githubusercontent.com/assets/6901566/21625708/2d49f8aa-d20d-11e6-901b-c9ae12add2ee.png)
+
+Video manager:
+![Video manager](https://cloud.githubusercontent.com/assets/6901566/21625710/30756eec-d20d-11e6-8021-a2a118e6c4aa.png)
+
+Music playlist:
+![Music playlist](https://cloud.githubusercontent.com/assets/6901566/21625713/34f63c9e-d20d-11e6-80bf-15e7ab7a197b.png)
+
+Image gallery (old):
+![Image gallery](https://cloud.githubusercontent.com/assets/6901566/21625714/380a102c-d20d-11e6-81b0-b2bee1ecf51a.png)
