@@ -23,5 +23,8 @@ Video manager:
 Music playlist:
 ![Music playlist](https://cloud.githubusercontent.com/assets/6901566/21625713/34f63c9e-d20d-11e6-80bf-15e7ab7a197b.png)
 
+Image gallery (since 0.28):
+![Image gallery (since 0.28)](https://cloud.githubusercontent.com/assets/6901566/22951194/8cd0a9e2-f308-11e6-9709-30dd0705263d.png)
+
 Image gallery (old):
 ![Image gallery](https://cloud.githubusercontent.com/assets/6901566/21625714/380a102c-d20d-11e6-81b0-b2bee1ecf51a.png)
