@@ -31,3 +31,6 @@ Image gallery (old):
 
 Games:
 ![Games](https://user-images.githubusercontent.com/6901566/35705890-144f19f2-07a4-11e8-8cf8-3e09cd554caa.png)
+
+Program guide:
+![Program guide](https://user-images.githubusercontent.com/6901566/35707774-6047bab0-07ab-11e8-87fc-3ee839c71514.png)
