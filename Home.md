@@ -9,7 +9,7 @@ Recordings list:
 ![Recordings list](https://cloud.githubusercontent.com/assets/6901566/21625688/1304ccea-d20d-11e6-9012-aa034ff839f6.png)
 
 Video browser:
-![Video browser](https://cloud.githubusercontent.com/assets/6901566/21625697/24a5d9f8-d20d-11e6-9575-4ddc5f20cb97.png)
+![video-browser](https://user-images.githubusercontent.com/6901566/35706153-f767f63c-07a4-11e8-9566-954823be59d6.png)
 
 Video gallery:
 ![Video gallery](https://cloud.githubusercontent.com/assets/6901566/21625704/29decad8-d20d-11e6-95bf-9640cb470696.png)
