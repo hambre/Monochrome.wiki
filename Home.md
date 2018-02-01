@@ -28,3 +28,6 @@ Image gallery (since 0.28):
 
 Image gallery (old):
 ![Image gallery](https://cloud.githubusercontent.com/assets/6901566/21625714/380a102c-d20d-11e6-81b0-b2bee1ecf51a.png)
+
+Games:
+![Games](https://user-images.githubusercontent.com/6901566/35705890-144f19f2-07a4-11e8-8cf8-3e09cd554caa.png)
